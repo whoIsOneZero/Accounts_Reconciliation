@@ -3,8 +3,8 @@ import pandas as pd
 # -----------------------------
 # CONFIG
 # -----------------------------
-INPUT_FILE = "Philo_sorted.xlsx"
-OUTPUT_FILE = "cleaned_output.xlsx"
+INPUT_FILE = "AYEDUASE03_SORTED.xlsx"
+OUTPUT_FILE = INPUT_FILE.replace('.xlsx', '_OUTPUT.xlsx')
 
 # -----------------------------
 # LOAD DATA
